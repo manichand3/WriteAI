@@ -6,7 +6,7 @@ const Editor = () => {
   const [result, setResult] = useState("");
   console.log(prompt);
   const ai = new GoogleGenAI({
-    apiKey: "AIzaSyD-kQRcK4BWJdR5A1QYC8dxdJJx9SI_BXg",
+    apiKey: "key-id",
   });
   const generateText = async () => {
     try {
